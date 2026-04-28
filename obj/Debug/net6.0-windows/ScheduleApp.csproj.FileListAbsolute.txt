@@ -1,0 +1,57 @@
+C:\Users\Admin\Desktop\джипити\bin\Debug\net6.0-windows\ScheduleApp.exe
+C:\Users\Admin\Desktop\джипити\bin\Debug\net6.0-windows\ScheduleApp.deps.json
+C:\Users\Admin\Desktop\джипити\bin\Debug\net6.0-windows\ScheduleApp.runtimeconfig.json
+C:\Users\Admin\Desktop\джипити\bin\Debug\net6.0-windows\ScheduleApp.dll
+C:\Users\Admin\Desktop\джипити\bin\Debug\net6.0-windows\ScheduleApp.pdb
+C:\Users\Admin\Desktop\джипити\obj\Debug\net6.0-windows\MainWindow.baml
+C:\Users\Admin\Desktop\джипити\obj\Debug\net6.0-windows\MainWindow.g.cs
+C:\Users\Admin\Desktop\джипити\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\Admin\Desktop\джипити\obj\Debug\net6.0-windows\ScheduleApp_MarkupCompile.cache
+C:\Users\Admin\Desktop\джипити\obj\Debug\net6.0-windows\ScheduleApp.g.resources
+C:\Users\Admin\Desktop\джипити\obj\Debug\net6.0-windows\ScheduleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\джипити\obj\Debug\net6.0-windows\ScheduleApp.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\джипити\obj\Debug\net6.0-windows\ScheduleApp.AssemblyInfo.cs
+C:\Users\Admin\Desktop\джипити\obj\Debug\net6.0-windows\ScheduleApp.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\джипити\obj\Debug\net6.0-windows\ScheduleApp.dll
+C:\Users\Admin\Desktop\джипити\obj\Debug\net6.0-windows\refint\ScheduleApp.dll
+C:\Users\Admin\Desktop\джипити\obj\Debug\net6.0-windows\ScheduleApp.pdb
+C:\Users\Admin\Desktop\джипити\obj\Debug\net6.0-windows\ScheduleApp.genruntimeconfig.cache
+C:\Users\Admin\Desktop\джипити\obj\Debug\net6.0-windows\ref\ScheduleApp.dll
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\bin\Debug\net6.0-windows\ScheduleApp.exe
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\bin\Debug\net6.0-windows\ScheduleApp.deps.json
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\bin\Debug\net6.0-windows\ScheduleApp.runtimeconfig.json
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\bin\Debug\net6.0-windows\ScheduleApp.dll
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\bin\Debug\net6.0-windows\ScheduleApp.pdb
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\obj\Debug\net6.0-windows\MainWindow.baml
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\obj\Debug\net6.0-windows\MainWindow.g.cs
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\obj\Debug\net6.0-windows\ScheduleApp_MarkupCompile.cache
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\obj\Debug\net6.0-windows\ScheduleApp.g.resources
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\obj\Debug\net6.0-windows\ScheduleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\obj\Debug\net6.0-windows\ScheduleApp.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\obj\Debug\net6.0-windows\ScheduleApp.AssemblyInfo.cs
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\obj\Debug\net6.0-windows\ScheduleApp.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\obj\Debug\net6.0-windows\ScheduleApp.dll
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\obj\Debug\net6.0-windows\refint\ScheduleApp.dll
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\obj\Debug\net6.0-windows\ScheduleApp.pdb
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\obj\Debug\net6.0-windows\ScheduleApp.genruntimeconfig.cache
+C:\Users\User\Desktop\уни в\1\задание 1\задание 1\obj\Debug\net6.0-windows\ref\ScheduleApp.dll
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\bin\Debug\net6.0-windows\ScheduleApp.exe
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\bin\Debug\net6.0-windows\ScheduleApp.deps.json
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\bin\Debug\net6.0-windows\ScheduleApp.runtimeconfig.json
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\bin\Debug\net6.0-windows\ScheduleApp.dll
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\bin\Debug\net6.0-windows\ScheduleApp.pdb
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\obj\Debug\net6.0-windows\MainWindow.baml
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\obj\Debug\net6.0-windows\MainWindow.g.cs
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\obj\Debug\net6.0-windows\ScheduleApp_MarkupCompile.cache
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\obj\Debug\net6.0-windows\ScheduleApp.g.resources
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\obj\Debug\net6.0-windows\ScheduleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\obj\Debug\net6.0-windows\ScheduleApp.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\obj\Debug\net6.0-windows\ScheduleApp.AssemblyInfo.cs
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\obj\Debug\net6.0-windows\ScheduleApp.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\obj\Debug\net6.0-windows\ScheduleApp.dll
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\obj\Debug\net6.0-windows\refint\ScheduleApp.dll
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\obj\Debug\net6.0-windows\ScheduleApp.pdb
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\obj\Debug\net6.0-windows\ScheduleApp.genruntimeconfig.cache
+C:\Users\User\Downloads\6801ee3635eab6.49079170itogovoe-zadanie (1)\Итоговое задание\obj\Debug\net6.0-windows\ref\ScheduleApp.dll

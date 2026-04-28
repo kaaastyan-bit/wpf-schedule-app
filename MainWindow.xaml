@@ -1,0 +1,37 @@
+<Window x:Class="ScheduleApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Расписание" Height="400" Width="600">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Margin="0 0 0 10">
+            <ComboBox Width="200" Margin="0 0 10 0"
+                      ItemsSource="{Binding Teachers}"
+                      DisplayMemberPath="Name"
+                      SelectedItem="{Binding SelectedTeacher}" />
+            <ComboBox Width="200"
+                      ItemsSource="{Binding Groups}"
+                      DisplayMemberPath="Name"
+                      SelectedItem="{Binding SelectedGroup}" />
+        </StackPanel>
+
+        <Grid Grid.Row="1" Margin="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <GroupBox Header="Предметы преподавателя в группе" Margin="5">
+                <ListBox ItemsSource="{Binding RelatedSubjects}" DisplayMemberPath="Name"/>
+            </GroupBox>
+
+            <GroupBox Header="Группы преподавателя" Grid.Column="1" Margin="5">
+                <ListBox ItemsSource="{Binding RelatedGroups}" DisplayMemberPath="Name"/>
+            </GroupBox>
+        </Grid>
+    </Grid>
+</Window>
